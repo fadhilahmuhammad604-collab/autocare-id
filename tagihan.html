@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tagihan &amp; Pembayaran | AUTOCARE.ID</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layar">
+
+  <header class="kepala">
+    <div class="kepala-baris">
+      <a href="riwayat.html">‹ &nbsp;KEMBALI</a>
+      <a class="kepala-akun" href="profil.html"><img src="ikon-akun.svg" alt="">AKUN</a>
+    </div>
+    <a class="logo" href="index.html">AUTOCARE.ID</a>
+  </header>
+
+  <main class="konten">
+    <div class="pembuka">
+      <p class="label-atas">PELANGGAN · DATA CONTOH</p>
+      <h1 class="judul">Tagihan &amp; Pembayaran</h1>
+      <p class="deskripsi">Simulasi pembayaran untuk servis selesai 15 September 2026, bukan booking aktif Oktober.</p>
+    </div>
+
+    <input class="sembunyi" type="radio" name="tab" id="tab-1" checked>
+    <input class="sembunyi" type="radio" name="tab" id="tab-2">
+    <div class="tab">
+      <label for="tab-1">Belum dibayar</label>
+      <label for="tab-2">Lunas</label>
+    </div>
+
+    <div class="panel panel-belum">
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Tagihan akhir contoh</h2>
+        <span class="badge">Belum dibayar · Ilustrasi</span>
+        <p>INV-150926-002 · AC-150926-002<br>Servis Berkala · Selesai 15 Sep 2026<br>Andi Pratama · Toyota Avanza · B 1234 ABC</p>
+      </section>
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Rincian yang disetujui</h2>
+        <dl class="rincian-biaya">
+          <div><dt>Oli mesin sesuai paket</dt><dd>Rp250.000</dd></div>
+          <div><dt>Filter oli</dt><dd>Rp50.000</dd></div>
+          <div><dt>Jasa servis rutin</dt><dd>Rp50.000</dd></div>
+          <div><dt>Inspeksi 30 titik</dt><dd>Gratis</dd></div>
+          <div><dt>Tambahan / promo</dt><dd>Rp0 / Rp0</dd></div>
+          <div class="pisah"><dt>Estimasi awal</dt><dd>Rp350.000</dd></div>
+          <div><dt>Tagihan akhir contoh</dt><dd>Rp350.000</dd></div>
+        </dl>
+      </section>
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Pilih metode pembayaran</h2>
+        <label class="radio"><input type="radio" name="metode" checked>Transfer virtual account (simulasi)</label>
+        <label class="radio"><input type="radio" name="metode">QRIS (simulasi)</label>
+        <p class="catatan">Metode dipilih, belum dibuat. Nomor pembayaran akan muncul setelah melanjutkan. Tidak ada rekening nyata pada contoh ini.</p>
+      </section>
+
+      <section class="kotak">
+        <p>Total pembayaran contoh</p>
+        <p class="harga harga-besar">Rp350.000</p>
+        <p>Tidak ada pembayaran yang diproses dari desain ini.</p>
+      </section>
+
+      <a class="tombol" href="riwayat.html">BAYAR Rp350.000 →</a>
+      <button class="tombol tombol-gelap" type="button" onclick="window.print()">UNDUH RINCIAN TAGIHAN</button>
+
+      <section class="kotak">
+        <p>Booking AC-281026-001 tetap terjadwal dengan estimasi Rp350.000. Tagihan akhir untuk booking tersebut belum diterbitkan.</p>
+      </section>
+    </div>
+
+    <div class="panel panel-lunas">
+      <section class="kotak">
+        <p>Belum ada tagihan yang lunas.</p>
+      </section>
+    </div>
+
+    <a class="bantuan-link bantuan-link-jarak" href="bantuan.html">Butuh bantuan? Buka pusat bantuan →</a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="index.html"><img src="ikon-beranda.svg" alt="">BERANDA</a>
+      <a href="layanan.html"><img src="ikon-layanan.svg" alt="">LAYANAN</a>
+      <a href="riwayat.html" aria-current="page"><img src="ikon-riwayat.svg" alt="">RIWAYAT</a>
+      <a href="profil.html"><img src="ikon-akun.svg" alt="">AKUN</a>
+    </nav>
+  </main>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak &amp; FAQ | AUTOCARE.ID</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layar">
+
+  <header class="kepala">
+    <div class="kepala-baris">
+      <a href="index.html">‹ &nbsp;KEMBALI</a>
+    </div>
+    <a class="logo" href="index.html">AUTOCARE.ID</a>
+  </header>
+
+  <main class="konten">
+    <div class="pembuka">
+      <p class="label-atas">PUBLIK</p>
+      <h1 class="judul">Kontak &amp; FAQ</h1>
+      <p class="deskripsi">Temukan jawaban atau sampaikan pertanyaan tentang kunjungan servis.</p>
+    </div>
+
+    <section class="kartu">
+      <h2 class="kartu-judul">Bantuan sesuai kebutuhanmu</h2>
+      <p>Sudah memiliki pemesanan? Buka bantuan dari akun agar pertanyaan terhubung dengan nomor booking yang tepat.</p>
+      <a class="tombol" href="bantuan.html">BUKA BANTUAN PEMESANAN →</a>
+      <p class="catatan">Kontak koordinasi tersedia pada pemesanan. Tidak ada nomor bisnis publik pada draf ini.</p>
+    </section>
+
+    <section class="kartu">
+      <h2 class="kartu-judul">Cari jawaban</h2>
+      <label class="isian">
+        <span>Kata kunci</span>
+        <input type="search" placeholder="Jadwal, biaya, atau lokasi servis"
+          oninput="document.querySelectorAll('.faq details').forEach(d => d.hidden = !d.textContent.toLowerCase().includes(this.value.toLowerCase().trim()))">
+      </label>
+    </section>
+
+    <h2 class="subjudul">Pertanyaan yang sering diajukan</h2>
+
+    <section class="kartu faq">
+      <details open>
+        <summary>Di mana layanan tersedia?</summary>
+        <p>Servis ke rumah tersedia di Jabodetabek, Bandung, dan Surabaya. Ketersediaan slot dikonfirmasi berdasarkan alamat.</p>
+      </details>
+      <details open>
+        <summary>Apakah harga di aplikasi sudah final?</summary>
+        <p>Harga mulai adalah estimasi. Mekanik mengonfirmasi rincian dan harga final sebelum pengerjaan; pekerjaan tambahan memerlukan persetujuan.</p>
+      </details>
+      <details open>
+        <summary>Apa yang harus disiapkan?</summary>
+        <p>Area parkir yang aman dan datar, akses kendaraan, kunci mobil, dan nomor WhatsApp yang aktif.</p>
+      </details>
+      <details open>
+        <summary>Bagaimana mengubah jadwal?</summary>
+        <p>Ajukan melalui bantuan pada booking terkait. Admin akan memeriksa slot pengganti sebelum mengonfirmasi perubahan.</p>
+      </details>
+      <details open>
+        <summary>Bagaimana jika ada keluhan?</summary>
+        <p>Gunakan Bantuan &amp; Keluhan, pilih booking, jelaskan kendala, lalu lampirkan bukti yang relevan.</p>
+      </details>
+    </section>
+
+    <section class="kotak">
+      <p>Jangan kirim kata sandi, kode OTP, atau data pembayaran sensitif melalui pesan bantuan.</p>
+    </section>
+
+    <a class="bantuan-link bantuan-link-jarak" href="bantuan.html">Butuh bantuan? Buka pusat bantuan →</a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="index.html" aria-current="page"><img src="ikon-beranda.svg" alt="">BERANDA</a>
+      <a href="layanan.html"><img src="ikon-layanan.svg" alt="">LAYANAN</a>
+      <a href="riwayat.html"><img src="ikon-riwayat.svg" alt="">RIWAYAT</a>
+      <a href="profil.html"><img src="ikon-akun.svg" alt="">AKUN</a>
+    </nav>
+  </main>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detail Servis | AUTOCARE.ID</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layar">
+
+  <header class="kepala">
+    <div class="kepala-baris">
+      <a href="layanan.html">‹ &nbsp;KEMBALI</a>
+    </div>
+    <a class="logo" href="index.html">AUTOCARE.ID</a>
+  </header>
+
+  <main class="konten">
+    <div class="pembuka">
+      <p class="label-atas">PEMESANAN SERVIS</p>
+      <h1 class="judul">Lengkapi detail servis</h1>
+      <p class="deskripsi">Isi data mobil dan tentukan jadwal kedatangan.</p>
+    </div>
+
+    <ol class="langkah">
+      <li class="aktif" aria-current="step"><b>1</b>Detail</li>
+      <li><b>2</b>Tinjau</li>
+      <li><b>3</b>Konfirmasi</li>
+    </ol>
+
+    <article class="kartu layanan layanan-ringkas">
+      <span class="layanan-ikon" aria-hidden="true">+</span>
+      <div class="layanan-info">
+        <h2>SERVIS BERKALA</h2>
+        <p>Oli mesin, filter, dan pemeriksaan rutin</p>
+        <span class="layanan-harga">Mulai Rp350.000</span>
+      </div>
+    </article>
+
+    <form class="formulir" action="tinjau.html">
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Kendaraan</h2>
+        <label class="isian">
+          <span>Mobil</span>
+          <select>
+            <option>Toyota Avanza · 2020</option>
+            <option>Honda Brio · 2021</option>
+            <option>Mitsubishi Xpander · 2022</option>
+          </select>
+        </label>
+        <div class="dua-kolom">
+          <label class="isian">
+            <span>Nomor polisi</span>
+            <input type="text" value="B 1234 ABC" required>
+          </label>
+          <label class="isian">
+            <span>Transmisi</span>
+            <select>
+              <option>Otomatis</option>
+              <option>Manual</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Lokasi servis</h2>
+        <label class="isian">
+          <span>Jenis lokasi</span>
+          <select>
+            <option>Rumah</option>
+            <option>Kantor</option>
+          </select>
+        </label>
+        <label class="isian">
+          <span>Alamat lengkap</span>
+          <input type="text" value="Jl. Melati No. 12, Tebet, Jakarta Selatan" required>
+        </label>
+        <label class="isian">
+          <span>Patokan</span>
+          <input type="text" value="Pagar putih, parkir di garasi">
+        </label>
+        <p class="catatan">Pastikan tersedia area parkir yang aman untuk servis.</p>
+      </section>
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Kontak pemesan</h2>
+        <label class="isian">
+          <span>Nama lengkap</span>
+          <input type="text" value="Andi Pratama" autocomplete="name" required>
+        </label>
+        <label class="isian">
+          <span>Nomor WhatsApp</span>
+          <input type="tel" value="0812-3456-7890" autocomplete="tel" required>
+        </label>
+        <p class="catatan">Untuk koordinasi kedatangan mekanik.</p>
+      </section>
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Tanggal &amp; waktu</h2>
+        <label class="isian">
+          <span>Tanggal servis</span>
+          <select>
+            <option>Rabu, 28 Oktober 2026</option>
+            <option>Kamis, 29 Oktober 2026</option>
+            <option>Jumat, 30 Oktober 2026</option>
+          </select>
+        </label>
+        <fieldset class="pilihan-waktu">
+          <legend>Waktu kedatangan (WIB)</legend>
+          <label><input class="sembunyi" type="radio" name="waktu" value="09.00–10.00" checked><span>09.00–10.00</span></label>
+          <label><input class="sembunyi" type="radio" name="waktu" value="11.00–12.00"><span>11.00–12.00</span></label>
+          <label><input class="sembunyi" type="radio" name="waktu" value="14.00–15.00"><span>14.00–15.00</span></label>
+        </fieldset>
+      </section>
+
+      <section class="kotak estimasi">
+        <div class="baris">
+          <span>Estimasi biaya</span>
+          <strong class="harga">Rp350.000</strong>
+        </div>
+        <h2 class="kotak-judul">INSPEKSI 30 TITIK GRATIS</h2>
+        <p>Harga ini estimasi, bukan tagihan akhir. Harga final dikonfirmasi sebelum pengerjaan.</p>
+      </section>
+
+      <button class="tombol" type="submit">TINJAU PEMESANAN →</button>
+    </form>
+
+    <a class="bantuan-link" href="bantuan.html">Butuh bantuan? Hubungi layanan pelanggan →</a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="index.html"><img src="ikon-beranda.svg" alt="">BERANDA</a>
+      <a href="layanan.html" aria-current="page"><img src="ikon-layanan.svg" alt="">LAYANAN</a>
+      <a href="riwayat.html"><img src="ikon-riwayat.svg" alt="">RIWAYAT</a>
+      <a href="profil.html"><img src="ikon-akun.svg" alt="">AKUN</a>
+    </nav>
+  </main>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bantuan &amp; Keluhan | AUTOCARE.ID</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layar">
+
+  <header class="kepala">
+    <div class="kepala-baris">
+      <a href="index.html">‹ &nbsp;KEMBALI</a>
+    </div>
+    <a class="logo" href="index.html">AUTOCARE.ID</a>
+  </header>
+
+  <main class="konten">
+    <div class="pembuka">
+      <p class="label-atas">PELANGGAN · DATA CONTOH</p>
+      <h1 class="judul">Bantuan &amp; Keluhan</h1>
+      <p class="deskripsi">Sampaikan kendala dan hubungkan dengan booking agar mudah ditelusuri.</p>
+    </div>
+
+    <section class="kotak sukses" id="terkirim" role="status">
+      <p>Permintaan bantuan terkirim (simulasi).</p>
+    </section>
+
+    <form class="formulir" action="bantuan.html#terkirim">
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Pemesanan terkait</h2>
+        <label class="isian">
+          <span>Pilih booking</span>
+          <select>
+            <option>AC-281026-001 · 28 Okt 2026</option>
+            <option>AC-150926-002 · 15 Sep 2026</option>
+          </select>
+        </label>
+        <p>Servis Berkala · Terjadwal<br>Toyota Avanza · B 1234 ABC</p>
+      </section>
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Jelaskan kebutuhan bantuan</h2>
+        <label class="isian">
+          <span>Kategori bantuan</span>
+          <select>
+            <option>Konfirmasi jadwal &amp; kedatangan</option>
+            <option>Tagihan &amp; pembayaran</option>
+            <option>Keluhan hasil servis</option>
+          </select>
+        </label>
+        <label class="isian">
+          <span>Judul pesan</span>
+          <input type="text" value="Konfirmasi akses garasi untuk mekanik" required>
+        </label>
+        <label class="isian">
+          <span>Pesan</span>
+          <textarea required>Mohon mekanik menghubungi saya sebelum tiba. Akses garasi melalui pagar putih di Jl. Melati No. 12, Tebet.</textarea>
+        </label>
+        <label class="isian unggah">
+          <span>Lampiran (opsional)</span>
+          <b>+ Tambahkan foto atau cuplikan layar</b>
+          <input class="sembunyi" type="file" accept=".jpg,.jpeg,.png,.pdf" multiple onchange="this.previousElementSibling.textContent = this.files.length + ' berkas dipilih'">
+        </label>
+        <p class="catatan">Maks. 3 berkas · JPG, PNG, PDF · 5 MB per berkas</p>
+      </section>
+
+      <section class="kotak">
+        <p>Nomor permintaan dan status bantuan dapat dilihat setelah tiket terkirim. Jangan cantumkan kata sandi, OTP, atau data kartu pembayaran.</p>
+      </section>
+
+      <button class="tombol" type="submit">KIRIM PERMINTAAN BANTUAN →</button>
+    </form>
+
+    <section class="kartu">
+      <h2 class="kartu-judul">Permintaan sebelumnya</h2>
+      <span class="badge">Ditutup · Data contoh</span>
+      <p>BNT-150926-001 · Salinan laporan servis<br>AC-150926-002 · 17 Sep 2026<br>Laporan dapat diakses melalui riwayat. <a href="riwayat.html">Lihat tiket ›</a></p>
+    </section>
+
+    <a class="bantuan-link bantuan-link-jarak" href="faq.html">Butuh bantuan? Buka pusat bantuan →</a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="index.html"><img src="ikon-beranda.svg" alt="">BERANDA</a>
+      <a href="layanan.html"><img src="ikon-layanan.svg" alt="">LAYANAN</a>
+      <a href="riwayat.html"><img src="ikon-riwayat.svg" alt="">RIWAYAT</a>
+      <a href="profil.html" aria-current="page"><img src="ikon-akun.svg" alt="">AKUN</a>
+    </nav>
+  </main>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Diri &amp; Alamat | AUTOCARE.ID</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layar">
+
+  <header class="kepala">
+    <div class="kepala-baris">
+      <a href="index.html">‹ &nbsp;KEMBALI</a>
+    </div>
+    <a class="logo" href="index.html">AUTOCARE.ID</a>
+  </header>
+
+  <main class="konten">
+    <div class="pembuka">
+      <p class="label-atas">PELANGGAN · DATA CONTOH</p>
+      <h1 class="judul">Data Diri &amp; Alamat</h1>
+      <p class="deskripsi">Kelola data pemesan contoh. Perubahan ini tidak mengubah layar profil yang sudah ada.</p>
+    </div>
+
+    <section class="kotak sukses" id="tersimpan" role="status">
+      <p>Data dan alamat tersimpan (simulasi).</p>
+    </section>
+
+    <form class="formulir" action="profil.html#tersimpan">
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Data pemesan</h2>
+        <label class="isian">
+          <span>Nama lengkap</span>
+          <input type="text" value="Andi Pratama" autocomplete="name" required>
+        </label>
+        <label class="isian">
+          <span>Nomor WhatsApp</span>
+          <input type="tel" value="0812-3456-7890" autocomplete="tel" required>
+        </label>
+        <label class="isian">
+          <span>Email (opsional)</span>
+          <input type="email" placeholder="Belum ditambahkan" autocomplete="email">
+        </label>
+        <p class="catatan">Nomor ini dipakai untuk koordinasi booking contoh, bukan kontak bisnis AUTOCARE.ID.</p>
+      </section>
+
+      <section class="kartu">
+        <h2 class="kartu-judul">Alamat tersimpan</h2>
+        <span class="badge">Rumah · Utama</span>
+        <p>Jl. Melati No. 12, Tebet, Jakarta Selatan<br>Pagar putih, parkir di garasi</p>
+        <p><a class="tebal" href="#ubah-alamat">Ubah alamat ›</a></p>
+        <hr class="garis">
+        <p class="catatan">1 alamat tersimpan</p>
+      </section>
+
+      <section class="kartu" id="ubah-alamat">
+        <h2 class="kartu-judul">Ubah alamat rumah</h2>
+        <label class="isian">
+          <span>Label alamat</span>
+          <input type="text" value="Rumah" required>
+        </label>
+        <label class="isian">
+          <span>Alamat lengkap</span>
+          <textarea required>Jl. Melati No. 12, Tebet, Jakarta Selatan</textarea>
+        </label>
+        <label class="isian">
+          <span>Kota / wilayah layanan</span>
+          <select>
+            <option>Jakarta Selatan · Jabodetabek</option>
+            <option>Bandung</option>
+            <option>Surabaya</option>
+          </select>
+        </label>
+        <label class="isian">
+          <span>Patokan &amp; akses parkir</span>
+          <input type="text" value="Pagar putih, parkir di garasi">
+        </label>
+        <label class="centang"><input type="checkbox" checked>Jadikan alamat utama</label>
+        <p class="catatan">Perubahan alamat tersimpan tidak memindahkan lokasi booking aktif. Ajukan perubahan melalui bantuan booking.</p>
+      </section>
+
+      <button class="tombol" type="submit">SIMPAN DATA &amp; ALAMAT</button>
+      <a class="tombol tombol-gelap" href="#ubah-alamat">+ TAMBAH ALAMAT LAIN</a>
+    </form>
+
+    <a class="bantuan-link bantuan-link-jarak" href="bantuan.html">Butuh bantuan? Buka pusat bantuan →</a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="index.html"><img src="ikon-beranda.svg" alt="">BERANDA</a>
+      <a href="layanan.html"><img src="ikon-layanan.svg" alt="">LAYANAN</a>
+      <a href="riwayat.html"><img src="ikon-riwayat.svg" alt="">RIWAYAT</a>
+      <a href="profil.html" aria-current="page"><img src="ikon-akun.svg" alt="">AKUN</a>
+    </nav>
+  </main>
+
+</div>
+</body>
+</html>
